@@ -1,0 +1,141 @@
+{
+  "dataset": "synthetic; not experimental sensor recordings",
+  "classes": [
+    "normal",
+    "sensor_bias",
+    "oscillation",
+    "signal_dropout"
+  ],
+  "train_devices": 36,
+  "test_devices": 12,
+  "train_windows": 2304,
+  "test_windows": 768,
+  "stress_devices": 12,
+  "stress_noise_multiplier": 2.5,
+  "models": {
+    "logistic_time": {
+      "accuracy": 0.9661458333333334,
+      "macro_f1": 0.9660586883368758,
+      "stress_macro_f1": 0.390718541983561,
+      "confusion_matrix": [
+        [
+          190,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          192,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          185,
+          4
+        ],
+        [
+          15,
+          2,
+          0,
+          175
+        ]
+      ]
+    },
+    "logistic_time_fft": {
+      "accuracy": 0.98046875,
+      "macro_f1": 0.980368998399579,
+      "stress_macro_f1": 0.40195637476290375,
+      "confusion_matrix": [
+        [
+          191,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          192,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          192,
+          0
+        ],
+        [
+          12,
+          2,
+          0,
+          178
+        ]
+      ]
+    },
+    "random_forest_time_fft": {
+      "accuracy": 0.9479166666666666,
+      "macro_f1": 0.9475412943555723,
+      "stress_macro_f1": 0.3252741685317077,
+      "confusion_matrix": [
+        [
+          172,
+          1,
+          0,
+          19
+        ],
+        [
+          0,
+          192,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          192,
+          0
+        ],
+        [
+          12,
+          8,
+          0,
+          172
+        ]
+      ]
+    },
+    "logistic_fft_noise_augmented": {
+      "accuracy": 0.98046875,
+      "macro_f1": 0.9804389021333823,
+      "stress_macro_f1": 0.94302874099554,
+      "confusion_matrix": [
+        [
+          192,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          192,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          192,
+          0
+        ],
+        [
+          15,
+          0,
+          0,
+          177
+        ]
+      ]
+    }
+  }
+}
